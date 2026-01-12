@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.bars {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 300px;
+  margin: 20px 0;
+}
+
+.bar {
+  width: 20px;
+  margin: 0 3px;
+  transition: height 0.2s linear;
+}
+
+.buttons button {
+  margin: 0 10px;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
